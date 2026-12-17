@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="475" viewBox="0 0 1000 475" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Which changes helped the same problems?</title>
+<desc>Each comparison counts changes in correctness across the same ten problems.</desc>
+<rect x="0.00" y="0.00" width="1000.00" height="475.00" fill="#ffffff"/>
+<rect x="36.00" y="29.00" width="6.00" height="29.00" fill="#00796f"/>
+<text x="56.00" y="53.00" font-size="29" text-anchor="start" font-weight="700" fill="#162e47">Which changes helped the same problems?</text>
+<text x="36.00" y="85.00" font-size="17" text-anchor="start" font-weight="400" fill="#496179">Each comparison counts changes in correctness across the same ten problems.</text>
+<rect x="36.00" y="111.00" width="14.00" height="14.00" fill="#b84d39"/>
+<text x="58.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">Correct to wrong</text>
+<rect x="264.00" y="111.00" width="14.00" height="14.00" fill="#00796f"/>
+<text x="286.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">Wrong to correct</text>
+<text x="945.00" y="124.00" font-size="16" text-anchor="end" font-weight="400" fill="#496179">Net hits</text>
+<rect x="534.00" y="146.00" width="2.00" height="251.00" fill="#cbd6e0"/>
+<text x="36.00" y="168.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S0 to S1</text>
+<rect x="347.00" y="150.00" width="188.00" height="24.00" fill="#b84d39"/>
+<text x="337.00" y="168.00" font-size="17" text-anchor="end" font-weight="700" fill="#b84d39">2</text>
+<text x="545.00" y="168.00" font-size="17" text-anchor="start" font-weight="700" fill="#00796f">0</text>
+<text x="945.00" y="168.00" font-size="18" text-anchor="end" font-weight="700" fill="#162e47">-2</text>
+<text x="36.00" y="212.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S1 to S2</text>
+<rect x="535.00" y="194.00" width="282.00" height="24.00" fill="#00796f"/>
+<text x="525.00" y="212.00" font-size="17" text-anchor="end" font-weight="700" fill="#b84d39">0</text>
+<text x="827.00" y="212.00" font-size="17" text-anchor="start" font-weight="700" fill="#00796f">3</text>
+<text x="945.00" y="212.00" font-size="18" text-anchor="end" font-weight="700" fill="#162e47">+3</text>
+<text x="36.00" y="256.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S2 to S3</text>
+<text x="525.00" y="256.00" font-size="17" text-anchor="end" font-weight="700" fill="#b84d39">0</text>
+<text x="545.00" y="256.00" font-size="17" text-anchor="start" font-weight="700" fill="#00796f">0</text>
+<text x="945.00" y="256.00" font-size="18" text-anchor="end" font-weight="700" fill="#162e47">0</text>
+<text x="36.00" y="300.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S3 to S4</text>
+<text x="525.00" y="300.00" font-size="17" text-anchor="end" font-weight="700" fill="#b84d39">0</text>
+<text x="545.00" y="300.00" font-size="17" text-anchor="start" font-weight="700" fill="#00796f">0</text>
+<text x="945.00" y="300.00" font-size="18" text-anchor="end" font-weight="700" fill="#162e47">0</text>
+<text x="36.00" y="344.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S4 to S5</text>
+<text x="525.00" y="344.00" font-size="17" text-anchor="end" font-weight="700" fill="#b84d39">0</text>
+<text x="545.00" y="344.00" font-size="17" text-anchor="start" font-weight="700" fill="#00796f">0</text>
+<text x="945.00" y="344.00" font-size="18" text-anchor="end" font-weight="700" fill="#162e47">0</text>
+<text x="36.00" y="388.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S5 to S6</text>
+<rect x="535.00" y="370.00" width="94.00" height="24.00" fill="#00796f"/>
+<text x="525.00" y="388.00" font-size="17" text-anchor="end" font-weight="700" fill="#b84d39">0</text>
+<text x="639.00" y="388.00" font-size="17" text-anchor="start" font-weight="700" fill="#00796f">1</text>
+<text x="945.00" y="388.00" font-size="18" text-anchor="end" font-weight="700" fill="#162e47">+1</text>
+<rect x="36.00" y="419.00" width="928.00" height="1.00" fill="#e5ebf0"/>
+<text x="36.00" y="452.00" font-size="16" text-anchor="start" font-weight="400" fill="#496179">The remaining problems kept the same correctness status. A net change of zero can hide gains and losses.</text>
+</svg>

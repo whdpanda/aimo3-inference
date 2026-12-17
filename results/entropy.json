@@ -1,0 +1,28 @@
+{
+  "source_sha256": "dcf42dd1f7f508d5f554b5de4086add1aed57b75111f1b4f81a3bd4f59bf44f6",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "cuda": "12.8",
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.9.0+cu128",
+    "triton": "3.5.0"
+  },
+  "wall_s": 3.726349229924381,
+  "scope": "synthetic resident GPU tensors",
+  "shape": [
+    8,
+    4096,
+    5
+  ],
+  "dtype": "float32",
+  "max_abs_error_bits": 2.384185791015625e-07,
+  "torch_ms": {
+    "p50": 0.0870399996638298,
+    "p95": 0.09504000097513199
+  },
+  "triton_ms": {
+    "p50": 0.009119999594986439,
+    "p95": 0.010239999741315842
+  },
+  "median_speedup": 9.543860036098962
+}

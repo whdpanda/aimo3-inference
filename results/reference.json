@@ -1,0 +1,171 @@
+{
+  "inputs": {
+    "dataset_sha256": "775ca45953577c97de374dd5bf02cd7cec178e60fd8fba0542965c709a9e281f",
+    "n": 10,
+    "model": "openai/gpt-oss-120b@b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+    "model_config_and_sizes": "27a23631d1ea08060c4f0a0f386f7735a51e034882f731cb747ffb29dccbb537",
+    "packages": {
+      "python": "3.12.3",
+      "vllm": "0.11.2",
+      "torch": "2.9.0",
+      "openai-harmony": "0.0.8",
+      "openai": "1.109.1",
+      "transformers": "4.57.1",
+      "jupyter-client": "8.10.0"
+    }
+  },
+  "runner_sha256": "b1646851317ca1a348654af93e8f65f1f47480d416eb5cbd2bc6f118af2868d1",
+  "runs": {
+    "S0-42": {
+      "n": 10,
+      "correct": 8,
+      "fallback": 2,
+      "selection_miss": 0,
+      "generation_miss": 0,
+      "wall_s": 1348.97,
+      "median_s": 125.97,
+      "device_peak_mib": 79597,
+      "early_stops": 0,
+      "used": 10,
+      "tokens": 279085,
+      "calls": 0,
+      "errors": 0,
+      "failures": 2,
+      "source": "measured"
+    },
+    "S1-42": {
+      "n": 10,
+      "correct": 6,
+      "fallback": 2,
+      "selection_miss": 0,
+      "generation_miss": 2,
+      "wall_s": 1089.54,
+      "median_s": 56.26,
+      "device_peak_mib": 79597,
+      "early_stops": 0,
+      "used": 10,
+      "tokens": 208290,
+      "calls": 147,
+      "errors": 11,
+      "failures": 2,
+      "source": "measured"
+    },
+    "S2-42": {
+      "n": 10,
+      "correct": 9,
+      "fallback": 1,
+      "selection_miss": 0,
+      "generation_miss": 0,
+      "wall_s": 1988.92,
+      "median_s": 224.27,
+      "device_peak_mib": 79597,
+      "early_stops": 0,
+      "used": 63,
+      "tokens": 857086,
+      "calls": 685,
+      "errors": 58,
+      "failures": 6,
+      "source": "measured"
+    },
+    "S3-42": {
+      "n": 10,
+      "correct": 9,
+      "fallback": 1,
+      "selection_miss": 0,
+      "generation_miss": 0,
+      "wall_s": null,
+      "median_s": null,
+      "device_peak_mib": null,
+      "early_stops": null,
+      "used": 63,
+      "tokens": 857086,
+      "calls": 685,
+      "errors": 58,
+      "failures": 6,
+      "source": "replay S2"
+    },
+    "S4-42": {
+      "n": 10,
+      "correct": 9,
+      "fallback": 0,
+      "selection_miss": 0,
+      "generation_miss": 1,
+      "wall_s": 1916.44,
+      "median_s": 187.5,
+      "device_peak_mib": 79597,
+      "early_stops": 0,
+      "used": 69,
+      "tokens": 928380,
+      "calls": 845,
+      "errors": 85,
+      "failures": 4,
+      "source": "measured"
+    },
+    "S5-42": {
+      "n": 10,
+      "correct": 9,
+      "fallback": 1,
+      "selection_miss": 0,
+      "generation_miss": 0,
+      "wall_s": 1459.96,
+      "median_s": 123.07,
+      "device_peak_mib": 79599,
+      "early_stops": 8,
+      "used": 41,
+      "tokens": 476538,
+      "calls": 372,
+      "errors": 43,
+      "failures": 1,
+      "source": "measured"
+    },
+    "S6-42": {
+      "n": 10,
+      "correct": 10,
+      "fallback": 0,
+      "selection_miss": 0,
+      "generation_miss": 0,
+      "wall_s": 1946.86,
+      "median_s": 138.52,
+      "device_peak_mib": 79599,
+      "early_stops": 9,
+      "used": 46,
+      "tokens": 810087,
+      "calls": 924,
+      "errors": 71,
+      "failures": 1,
+      "source": "measured"
+    }
+  },
+  "paired": {
+    "S0 to S1 (42)": {
+      "wins": 0,
+      "losses": 2,
+      "unchanged": 8
+    },
+    "S1 to S2 (42)": {
+      "wins": 3,
+      "losses": 0,
+      "unchanged": 7
+    },
+    "S2 to S3 (42)": {
+      "wins": 0,
+      "losses": 0,
+      "unchanged": 10
+    },
+    "S3 to S4 (42)": {
+      "wins": 0,
+      "losses": 0,
+      "unchanged": 10
+    },
+    "S4 to S5 (42)": {
+      "wins": 0,
+      "losses": 0,
+      "unchanged": 10
+    },
+    "S5 to S6 (42)": {
+      "wins": 1,
+      "losses": 0,
+      "unchanged": 9
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "S0": {"parent": null, "set": {"tools": false, "samples": 1, "vote": "majority", "quorum": null, "adaptive": false, "prompt": "short", "temperature": 1.0}},
+  "S1": {"parent": "S0", "set": {"tools": true}},
+  "S2": {"parent": "S1", "set": {"samples": 8}},
+  "S3": {"parent": "S2", "set": {"vote": "entropy"}},
+  "S4": {"parent": "S3", "set": {"prompt": "full"}},
+  "S5": {"parent": "S4", "set": {"quorum": 4}},
+  "S6": {"parent": "S5", "set": {"adaptive": true}}
+}

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="438" viewBox="0 0 1000 438" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Does short-answer training transfer?</title>
+<desc>Greedy decoding  /  Same questions before and after adapter reload  /  256 new tokens, no tools</desc>
+<rect x="0.00" y="0.00" width="1000.00" height="438.00" fill="#ffffff"/>
+<rect x="36.00" y="29.00" width="6.00" height="29.00" fill="#00796f"/>
+<text x="56.00" y="53.00" font-size="29" text-anchor="start" font-weight="700" fill="#162e47">Does short-answer training transfer?</text>
+<text x="36.00" y="85.00" font-size="17" text-anchor="start" font-weight="400" fill="#496179">Greedy decoding  /  Same questions before and after adapter reload  /  256 new tokens, no tools</text>
+<rect x="36.00" y="111.00" width="14.00" height="14.00" fill="#00796f"/>
+<text x="58.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">Correct</text>
+<rect x="204.00" y="111.00" width="14.00" height="14.00" fill="#355b9f"/>
+<text x="226.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">Parsed, incorrect</text>
+<rect x="454.00" y="111.00" width="14.00" height="14.00" fill="#cbd6e0"/>
+<text x="476.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">No parsed answer</text>
+<text x="36.00" y="165.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">GSM8K    n = 64</text>
+<text x="958.00" y="165.00" font-size="16" text-anchor="end" font-weight="400" fill="#496179">3 gained   /   12 lost</text>
+<text x="36.00" y="199.00" font-size="17" text-anchor="start" font-weight="400" fill="#162e47">Base</text>
+<rect x="122.00" y="177.00" width="671.25" height="32.00" fill="#00796f"/>
+<text x="457.62" y="199.00" font-size="17" text-anchor="middle" font-weight="700" fill="white">60</text>
+<rect x="793.25" y="177.00" width="44.75" height="32.00" fill="#355b9f"/>
+<text x="815.62" y="199.00" font-size="17" text-anchor="middle" font-weight="700" fill="white">4</text>
+<text x="958.00" y="199.00" font-size="16" text-anchor="end" font-weight="400" fill="#162e47">60/64 right</text>
+<text x="36.00" y="236.00" font-size="17" text-anchor="start" font-weight="400" fill="#162e47">LoRA</text>
+<rect x="122.00" y="214.00" width="570.56" height="32.00" fill="#00796f"/>
+<text x="407.28" y="236.00" font-size="17" text-anchor="middle" font-weight="700" fill="white">51</text>
+<rect x="692.56" y="214.00" width="123.06" height="32.00" fill="#355b9f"/>
+<text x="754.09" y="236.00" font-size="17" text-anchor="middle" font-weight="700" fill="white">11</text>
+<rect x="815.62" y="214.00" width="22.38" height="32.00" fill="#cbd6e0"/>
+<text x="958.00" y="236.00" font-size="16" text-anchor="end" font-weight="400" fill="#162e47">51/64 right</text>
+<text x="36.00" y="281.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">AIMO3 reference    n = 10</text>
+<text x="958.00" y="281.00" font-size="16" text-anchor="end" font-weight="400" fill="#496179">0 gained   /   0 lost</text>
+<text x="36.00" y="315.00" font-size="17" text-anchor="start" font-weight="400" fill="#162e47">Base</text>
+<rect x="122.00" y="293.00" width="716.00" height="32.00" fill="#cbd6e0"/>
+<text x="480.00" y="315.00" font-size="17" text-anchor="middle" font-weight="700" fill="#162e47">10</text>
+<text x="958.00" y="315.00" font-size="16" text-anchor="end" font-weight="400" fill="#162e47">0/10 right</text>
+<text x="36.00" y="352.00" font-size="17" text-anchor="start" font-weight="400" fill="#162e47">LoRA</text>
+<rect x="122.00" y="330.00" width="143.20" height="32.00" fill="#355b9f"/>
+<text x="193.60" y="352.00" font-size="17" text-anchor="middle" font-weight="700" fill="white">2</text>
+<rect x="265.20" y="330.00" width="572.80" height="32.00" fill="#cbd6e0"/>
+<text x="551.60" y="352.00" font-size="17" text-anchor="middle" font-weight="700" fill="#162e47">8</text>
+<text x="958.00" y="352.00" font-size="16" text-anchor="end" font-weight="400" fill="#162e47">0/10 right</text>
+<rect x="36.00" y="382.00" width="928.00" height="1.00" fill="#e5ebf0"/>
+<text x="36.00" y="415.00" font-size="16" text-anchor="start" font-weight="400" fill="#496179">Each bar spans its own evaluation set. Segment labels are counts. The report gives exact values for narrow segments.</text>
+</svg>

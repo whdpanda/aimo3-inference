@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="524" viewBox="0 0 1000 524" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Compute time and solved problems</title>
+<desc>Six live runs and one replay  /  Total wall time over ten problems  /  Model startup excluded</desc>
+<rect x="0.00" y="0.00" width="1000.00" height="524.00" fill="#ffffff"/>
+<rect x="36.00" y="29.00" width="6.00" height="29.00" fill="#00796f"/>
+<text x="56.00" y="53.00" font-size="29" text-anchor="start" font-weight="700" fill="#162e47">Compute time and solved problems</text>
+<text x="36.00" y="85.00" font-size="17" text-anchor="start" font-weight="400" fill="#496179">Six live runs and one replay  /  Total wall time over ten problems  /  Model startup excluded</text>
+<text x="120.00" y="124.00" font-size="16" text-anchor="start" font-weight="700" fill="#355b9f">Minutes</text>
+<text x="672.00" y="124.00" font-size="16" text-anchor="start" font-weight="700" fill="#00796f">Problems solved</text>
+<text x="36.00" y="168.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S0</text>
+<rect x="120.00" y="151.00" width="414.00" height="22.00" fill="#e5ebf0"/>
+<rect x="120.00" y="151.00" width="280.79" height="22.00" fill="#355b9f"/>
+<text x="608.00" y="168.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">22.48</text>
+<rect x="672.00" y="152.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="694.00" y="152.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="716.00" y="152.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="738.00" y="152.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="760.00" y="152.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="782.00" y="152.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="804.00" y="152.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="826.00" y="152.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="848.00" y="152.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<rect x="870.00" y="152.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<text x="960.00" y="168.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">8/10</text>
+<text x="36.00" y="212.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S1</text>
+<rect x="120.00" y="195.00" width="414.00" height="22.00" fill="#e5ebf0"/>
+<rect x="120.00" y="195.00" width="226.79" height="22.00" fill="#355b9f"/>
+<text x="608.00" y="212.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">18.16</text>
+<rect x="672.00" y="196.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="694.00" y="196.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="716.00" y="196.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="738.00" y="196.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="760.00" y="196.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="782.00" y="196.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="804.00" y="196.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<rect x="826.00" y="196.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<rect x="848.00" y="196.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<rect x="870.00" y="196.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<text x="960.00" y="212.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">6/10</text>
+<text x="36.00" y="256.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S2</text>
+<rect x="120.00" y="239.00" width="414.00" height="22.00" fill="#e5ebf0"/>
+<rect x="120.00" y="239.00" width="414.00" height="22.00" fill="#355b9f"/>
+<text x="608.00" y="256.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">33.15</text>
+<rect x="672.00" y="240.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="694.00" y="240.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="716.00" y="240.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="738.00" y="240.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="760.00" y="240.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="782.00" y="240.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="804.00" y="240.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="826.00" y="240.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="848.00" y="240.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="870.00" y="240.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<text x="960.00" y="256.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">9/10</text>
+<text x="36.00" y="300.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S3</text>
+<text x="120.00" y="300.00" font-size="17" text-anchor="start" font-weight="400" fill="#496179">Replay of S2 candidates</text>
+<text x="608.00" y="300.00" font-size="17" text-anchor="end" font-weight="400" fill="#496179">—</text>
+<rect x="672.00" y="284.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="694.00" y="284.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="716.00" y="284.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="738.00" y="284.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="760.00" y="284.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="782.00" y="284.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="804.00" y="284.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="826.00" y="284.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="848.00" y="284.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="870.00" y="284.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<text x="960.00" y="300.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">9/10</text>
+<text x="36.00" y="344.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S4</text>
+<rect x="120.00" y="327.00" width="414.00" height="22.00" fill="#e5ebf0"/>
+<rect x="120.00" y="327.00" width="398.91" height="22.00" fill="#355b9f"/>
+<text x="608.00" y="344.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">31.94</text>
+<rect x="672.00" y="328.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="694.00" y="328.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="716.00" y="328.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="738.00" y="328.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="760.00" y="328.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="782.00" y="328.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="804.00" y="328.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="826.00" y="328.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="848.00" y="328.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="870.00" y="328.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<text x="960.00" y="344.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">9/10</text>
+<text x="36.00" y="388.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S5</text>
+<rect x="120.00" y="371.00" width="414.00" height="22.00" fill="#e5ebf0"/>
+<rect x="120.00" y="371.00" width="303.90" height="22.00" fill="#355b9f"/>
+<text x="608.00" y="388.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">24.33</text>
+<rect x="672.00" y="372.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="694.00" y="372.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="716.00" y="372.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="738.00" y="372.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="760.00" y="372.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="782.00" y="372.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="804.00" y="372.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="826.00" y="372.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="848.00" y="372.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="870.00" y="372.00" width="18.00" height="20.00" fill="#e5ebf0"/>
+<text x="960.00" y="388.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">9/10</text>
+<text x="36.00" y="432.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">S6</text>
+<rect x="120.00" y="415.00" width="414.00" height="22.00" fill="#e5ebf0"/>
+<rect x="120.00" y="415.00" width="405.25" height="22.00" fill="#355b9f"/>
+<text x="608.00" y="432.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">32.45</text>
+<rect x="672.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="694.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="716.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="738.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="760.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="782.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="804.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="826.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="848.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<rect x="870.00" y="416.00" width="18.00" height="20.00" fill="#00796f"/>
+<text x="960.00" y="432.00" font-size="17" text-anchor="end" font-weight="400" fill="#162e47">10/10</text>
+<rect x="36.00" y="468.00" width="928.00" height="1.00" fill="#e5ebf0"/>
+<text x="36.00" y="501.00" font-size="16" text-anchor="start" font-weight="400" fill="#496179">S3 has no independent timing. S6 uses only the first ten positions of the competition budget.</text>
+</svg>

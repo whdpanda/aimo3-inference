@@ -1,0 +1,107 @@
+{
+  "source_sha256": "646f814ab531f5c95cb07591ca4639f5dfbf5429aee77ccf7479343f4aa7b48d",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "cuda": "12.8",
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.9.0+cu128",
+    "transformers": "4.57.1",
+    "peft": "0.17.1",
+    "accelerate": "1.11.0",
+    "safetensors": "0.8.0"
+  },
+  "wall_s": 600.3177096149884,
+  "model": "openai/gpt-oss-20b",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "base_parameters": 20914757184,
+  "trainable_parameters": 7962624,
+  "method": "BF16 attention LoRA",
+  "targets": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "rank": 16,
+  "alpha": 32,
+  "learning_rate": 0.0001,
+  "seed": 42,
+  "dataset": "openai/grade-school-math",
+  "data_revision": "3101c7d5072418e28b9008a6636bde82a006892c",
+  "reference_sha256": "775ca45953577c97de374dd5bf02cd7cec178e60fd8fba0542965c709a9e281f",
+  "train_rows": 256,
+  "gradient_accumulation": 8,
+  "optimizer_steps": 32,
+  "windows": [
+    {
+      "end": 4,
+      "loss": 1.1493100309744477,
+      "gradient_norm": 5.915430426597595
+    },
+    {
+      "end": 8,
+      "loss": 0.8200240824371576,
+      "gradient_norm": 2.1580725014209747
+    },
+    {
+      "end": 12,
+      "loss": 0.8358011916279793,
+      "gradient_norm": 1.8514862358570099
+    },
+    {
+      "end": 16,
+      "loss": 0.7417622837238014,
+      "gradient_norm": 1.3431057333946228
+    },
+    {
+      "end": 20,
+      "loss": 0.6654682010412216,
+      "gradient_norm": 1.3960119783878326
+    },
+    {
+      "end": 24,
+      "loss": 0.7129124598577619,
+      "gradient_norm": 1.5066873133182526
+    },
+    {
+      "end": 28,
+      "loss": 0.6956550916656852,
+      "gradient_norm": 1.4165323674678802
+    },
+    {
+      "end": 32,
+      "loss": 0.5828761393204331,
+      "gradient_norm": 1.1899044811725616
+    }
+  ],
+  "first_loss": 1.7097598165273666,
+  "last_loss": 0.5383998956531286,
+  "initial_sha256": "6b62f994c28a69073dc12ef68dbc54e784e4d6d40a89f9169c3513f119cd5561",
+  "reloaded_sha256": "6065e66883405889e865983e9df0e6142659a55c97f03cfb84c0367ac9c2c34f",
+  "reload_verified": true,
+  "train_peak_bytes": 43041022464,
+  "decode": "greedy, final channel, no tools",
+  "max_new_tokens": 256,
+  "evaluation": {
+    "gsm8k": {
+      "n": 64,
+      "before_correct": 60,
+      "after_correct": 51,
+      "before_unparsed": 0,
+      "after_unparsed": 2,
+      "wins": 3,
+      "losses": 12,
+      "unchanged": 49
+    },
+    "reference": {
+      "n": 10,
+      "before_correct": 0,
+      "after_correct": 0,
+      "before_unparsed": 10,
+      "after_unparsed": 8,
+      "wins": 0,
+      "losses": 0,
+      "unchanged": 10
+    }
+  }
+}

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="381" viewBox="0 0 1000 381" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>GPU latency of top-five entropy reduction</title>
+<desc>FP32  /  8 attempts × 4,096 positions × 5 log probabilities  /  Synthetic inputs already on GPU</desc>
+<rect x="0.00" y="0.00" width="1000.00" height="381.00" fill="#ffffff"/>
+<rect x="36.00" y="29.00" width="6.00" height="29.00" fill="#00796f"/>
+<text x="56.00" y="53.00" font-size="29" text-anchor="start" font-weight="700" fill="#162e47">GPU latency of top-five entropy reduction</text>
+<text x="36.00" y="85.00" font-size="17" text-anchor="start" font-weight="400" fill="#496179">FP32  /  8 attempts × 4,096 positions × 5 log probabilities  /  Synthetic inputs already on GPU</text>
+<rect x="36.00" y="111.00" width="14.00" height="14.00" fill="#355b9f"/>
+<text x="58.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">PyTorch</text>
+<rect x="211.00" y="111.00" width="14.00" height="14.00" fill="#00796f"/>
+<text x="233.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">Triton</text>
+<text x="961.00" y="124.00" font-size="16" text-anchor="end" font-weight="400" fill="#496179">Microseconds</text>
+<text x="36.00" y="183.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">p50</text>
+<rect x="119.00" y="149.00" width="628.26" height="24.00" fill="#355b9f"/>
+<text x="961.00" y="167.00" font-size="18" text-anchor="end" font-weight="400" fill="#162e47">87.04</text>
+<rect x="119.00" y="181.00" width="65.83" height="24.00" fill="#00796f"/>
+<text x="961.00" y="199.00" font-size="18" text-anchor="end" font-weight="400" fill="#162e47">9.12</text>
+<text x="36.00" y="266.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">p95</text>
+<rect x="119.00" y="232.00" width="686.00" height="24.00" fill="#355b9f"/>
+<text x="961.00" y="250.00" font-size="18" text-anchor="end" font-weight="400" fill="#162e47">95.04</text>
+<rect x="119.00" y="264.00" width="73.91" height="24.00" fill="#00796f"/>
+<text x="961.00" y="282.00" font-size="18" text-anchor="end" font-weight="400" fill="#162e47">10.24</text>
+<rect x="36.00" y="325.00" width="928.00" height="1.00" fill="#e5ebf0"/>
+<text x="36.00" y="358.00" font-size="16" text-anchor="start" font-weight="400" fill="#496179">Median ratio (PyTorch / Triton) = 9.54×. Maximum error vs. solver = 2.38e-07 bits. Excludes data transfer.</text>
+</svg>

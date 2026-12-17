@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="316" viewBox="0 0 1000 316" role="img" font-family="Arial, Helvetica, sans-serif">
+<title>Answer format under a 256-token limit</title>
+<desc>Qwen3-8B on CPU  /  10 reference problems per prompt  /  Counts of final answers</desc>
+<rect x="0.00" y="0.00" width="1000.00" height="316.00" fill="#ffffff"/>
+<rect x="36.00" y="29.00" width="6.00" height="29.00" fill="#00796f"/>
+<text x="56.00" y="53.00" font-size="29" text-anchor="start" font-weight="700" fill="#162e47">Answer format under a 256-token limit</text>
+<text x="36.00" y="85.00" font-size="17" text-anchor="start" font-weight="400" fill="#496179">Qwen3-8B on CPU  /  10 reference problems per prompt  /  Counts of final answers</text>
+<rect x="36.00" y="111.00" width="14.00" height="14.00" fill="#00796f"/>
+<text x="58.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">Correct</text>
+<rect x="208.00" y="111.00" width="14.00" height="14.00" fill="#355b9f"/>
+<text x="230.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">Parsed, incorrect</text>
+<rect x="451.00" y="111.00" width="14.00" height="14.00" fill="#cbd6e0"/>
+<text x="473.00" y="124.00" font-size="16" text-anchor="start" font-weight="400" fill="#162e47">No parsed answer</text>
+<text x="36.00" y="172.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">Standard prompt</text>
+<rect x="235.00" y="150.00" width="725.00" height="32.00" fill="#cbd6e0"/>
+<text x="597.50" y="172.00" font-size="17" text-anchor="middle" font-weight="700" fill="#162e47">10</text>
+<text x="36.00" y="227.00" font-size="18" text-anchor="start" font-weight="700" fill="#162e47">80-word request</text>
+<rect x="235.00" y="205.00" width="72.50" height="32.00" fill="#00796f"/>
+<text x="271.25" y="227.00" font-size="17" text-anchor="middle" font-weight="700" fill="white">1</text>
+<rect x="307.50" y="205.00" width="217.50" height="32.00" fill="#355b9f"/>
+<text x="416.25" y="227.00" font-size="17" text-anchor="middle" font-weight="700" fill="white">3</text>
+<rect x="525.00" y="205.00" width="435.00" height="32.00" fill="#cbd6e0"/>
+<text x="742.50" y="227.00" font-size="17" text-anchor="middle" font-weight="700" fill="#162e47">6</text>
+<rect x="36.00" y="260.00" width="928.00" height="1.00" fill="#e5ebf0"/>
+<text x="36.00" y="293.00" font-size="16" text-anchor="start" font-weight="400" fill="#496179">Token limit reached in 10/10 standard and 6/10 concise responses. Both prompts used the same problems.</text>
+</svg>
